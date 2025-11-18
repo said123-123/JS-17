@@ -1,0 +1,16 @@
+body {
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.buttons{
+  margin-top: 10px;
+}
+.buttons button {
+  margin: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
